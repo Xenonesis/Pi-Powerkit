@@ -237,6 +237,17 @@ else
 fi
 
 # =========================================================
+#  7. PATCH PI ADAPTER (DeepSeek/TokenRouter reasoning_content)
+# =========================================================
+echo ""
+echo "--- Pi adapter patch ---"
+if command -v node &>/dev/null; then
+  node "$SRC_DIR/bootstrap/patch-pi-adapter.js" || echo "  adapter patch skipped"
+else
+  echo "  node not found — skipped"
+fi
+
+# =========================================================
 #  DONE
 # =========================================================
 echo ""

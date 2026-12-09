@@ -50,15 +50,11 @@ Only models whose proxy pricing is **exactly zero** for both prompt and completi
 registered. Missing pricing is treated as **paid** (fail closed), so a paid model can
 never be selected by accident.
 
-At time of writing, 5 models qualified:
+At time of writing, 1 model qualifies — the Nous free catalogue rotates, re-run `/hermes models` to see the current set:
 
 | Model | ctx | max out | tools | reasoning |
 |---|---|---|---|---|
-| `stepfun/step-3.7-flash:free` | 262K | 256K | yes | yes |
-| `upstage/solar-mini4:free` | 524K | 131K | yes | yes |
-| `meituan/longcat-2.5:free` | 1M | 131K | yes | no |
-| `qwen/qwen4-max:free` | 1M | 131K | yes | yes |
-| `tencent/hy4-flash:free` | 1M | 66K | yes | yes |
+| `upstage/solar-mini-4-5:free` | 524K | 131K | yes | no |
 
 Models on Nous Portal's published `freeRecommendedModels` list are labelled normally;
 the rest are labelled `(zero-priced)` because they are free-priced today but not on the

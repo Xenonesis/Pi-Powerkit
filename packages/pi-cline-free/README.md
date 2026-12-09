@@ -1,13 +1,12 @@
 # pi-cline-free
 
-11 verified-working Cline free models + 1 TokenRouter model, registered as the `cline` and `tokenrouter` providers in pi.
+2 live-verified Cline free models, registered as the `cline` provider in pi. TokenRouter is a separate package (`pi-tokenrouter`).
 
 ## Features
 
-- **11 Cline free models** — all tested working as of last update
-- **1 TokenRouter model** — Minimax-M3
+- **2 Cline free models** — from `/ai/cline/recommended-models` free list, checked 2026-12-09
 - **Free** — no cost for any model
-- **Verified** — only models that returned 200 OK included
+- **Verified** — only ids returned by the official free-models endpoint are registered
 
 ## Install
 
@@ -26,26 +25,13 @@ pi install git:github.com/<you>/pi-powerkit/tree/main/packages/pi-cline-free
 
 ## Models
 
-### Cline (11 verified)
-- `openrouter/owl-alpha`
-- `nvidia/nemotron-3-ultra-550b-a55b:free`
-- `nvidia/nemotron-3-super-120b-a12b:free`
-- `google/gemma-4-26b-a4b-it:free`
-- `google/gemma-4-31b-it:free`
-- `nvidia/nemotron-3-nano-30b-a3b:free`
-- `openrouter/free`
-- `openai/gpt-oss-120b:free`
-- `liquid/lfm-2.5-1.2b-instruct:free`
-- `nex-agi/nex-n2-pro:free`
-- `nvidia/nemotron-nano-12b-v2-vl:free`
-
-### TokenRouter (1)
-- `MiniMax-M3`
+### Cline (2 live-verified, 2026-12-09)
+- `cline-free/nemotron-3.5-super-vl`
+- `nvidia/nemotron-3.5-lightning-free`
 
 ## Get API keys
 
 - **Cline**: https://app.cline.bot/ (free tier available)
-- **TokenRouter**: https://tokenrouter.com/
 
 ## License
 

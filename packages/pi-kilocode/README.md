@@ -18,21 +18,23 @@ Registers **KiloCode** provider in pi with **11 live-verified free models** that
 
 Or just copy `extensions/kilocode-provider.ts` to `~/.pi/agent/extensions/`.
 
-## Models (live-verified 2026-11-12)
+## Models (live-pricing 0/0, checked 2026-12-09)
 
 | Model | Context | Max Tokens | Reasoning | Vision |
 |-------|---------|-----------|-----------|--------|
-| `kilo-auto/free` | 256K | 32.8K | no | no |
+| `kilo-auto/free` | 256K | 33K | no | no |
+| `meta/muse-ember-1.1:free` | 1.0M | 524K | yes | yes |
+| `recursive/flint-v1.1:free` | 262K | 236K | yes | no |
+| `scaledown/toolcall:free` | 1.0M | 900K | no | no |
+| `liquid/lfm-3-1.7b:free` | 262K | 8K | yes | no |
+| `particle-ai/particle-1:free` | 1.0M | 944K | yes | yes |
 | `nvidia/nemotron-3.5-super-vl:free` | 1.0M | 131K | yes | yes |
+| `nvidia/nemotron-3.5-lightning:free` | 1.0M | 66K | yes | no |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1.0M | 66K | yes | no |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | 66K | yes | yes |
+| `google/gemma-4-31b-it:free` | 262K | 33K | yes | yes |
+| `openrouter/free` | 200K | 66K | no | yes |
 | `stealth/glyph-cluster` | 256K | 256K | yes | no |
-| `baidu/ernie-5.5-flash-preview:free` | 1.0M | 921.6K | yes | no |
-| `liquid/lfm-3-1.7b:free` | 262K | 8.2K | yes | no |
-| `dots-studio/dots-3-note-preview:free` | 512K | 460.8K | yes | yes |
-| `nvidia/nemotron-3.5-lightning:free` | 1.0M | 65.5K | yes | no |
-| `cohere/north-mini-code:free` | 256K | 64K | yes | no |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1.0M | 65.5K | yes | no |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | 65.5K | yes | yes |
-| `openrouter/free` | 200K | 32.8K | no | yes |
 
 > **Note:** KiloCode proxies through OpenRouter's free tier. Models may occasionally return reasoning-only responses. Retry if you get empty output.
 

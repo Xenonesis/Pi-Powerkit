@@ -110,166 +110,184 @@
       "models": [
         {
           "id": "kilo-auto/free",
-          "name": "Kilo Auto Free",
+          "name": "Auto Free",
           "reasoning": false,
           "input": [
             "text"
           ],
+          "contextWindow": 256000,
+          "maxTokens": 32768,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 256000,
-          "maxTokens": 32768
+          }
         },
         {
-          "id": "nvidia/nemotron-3.5-super-vl:free",
-          "name": "NVIDIA Nemotron 3.5 Super VL (free)",
+          "id": "meta/muse-ember-1.1:free",
+          "name": "Meta: Muse Ember 1.1 (free)",
           "reasoning": true,
           "input": [
             "text",
             "image"
           ],
+          "contextWindow": 1048576,
+          "maxTokens": 524288,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
+          }
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "Recursive: Flint 1.1 (free)",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 235929,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "scaledown/toolcall:free",
+          "name": "ScaleDown: Toolcall (free)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
           "contextWindow": 1000000,
-          "maxTokens": 131072
-        },
-        {
-          "id": "stealth/glyph-cluster",
-          "name": "Stealth Glyph Cluster (free)",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
+          "maxTokens": 900000,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 256000,
-          "maxTokens": 256000
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "name": "Baidu ERNIE 5.5 Flash Preview (free)",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 1024000,
-          "maxTokens": 921600
+          }
         },
         {
           "id": "liquid/lfm-3-1.7b:free",
-          "name": "LiquidAI LFM3 1.7B (free)",
+          "name": "LiquidAI: LFM3-1.7B (free)",
           "reasoning": true,
           "input": [
             "text"
           ],
+          "contextWindow": 262144,
+          "maxTokens": 8192,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 262144,
-          "maxTokens": 8192
+          }
         },
         {
-          "id": "dots-studio/dots-3-note-preview:free",
-          "name": "Dots Studio Dots3-Note Preview (free)",
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
           "reasoning": true,
           "input": [
             "text",
             "image"
           ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 512000,
-          "maxTokens": 460800
+          }
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
         },
         {
           "id": "nvidia/nemotron-3.5-lightning:free",
-          "name": "NVIDIA Nemotron 3.5 Lightning (free)",
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
           "reasoning": true,
           "input": [
             "text"
           ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
           "contextWindow": 1000000,
-          "maxTokens": 65536
-        },
-        {
-          "id": "cohere/north-mini-code:free",
-          "name": "Cohere North Mini Code (free)",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
+          "maxTokens": 65536,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 256000,
-          "maxTokens": 64000
+          }
         },
         {
           "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "name": "NVIDIA Nemotron 3 Ultra 550B (free)",
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
           "reasoning": true,
           "input": [
             "text"
           ],
+          "contextWindow": 1000000,
+          "maxTokens": 65536,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 1000000,
-          "maxTokens": 65536
+          }
         },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-          "name": "NVIDIA Nemotron 3 Nano Omni (free)",
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
           "reasoning": true,
           "input": [
             "text",
             "image"
           ],
+          "contextWindow": 256000,
+          "maxTokens": 65536,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 256000,
-          "maxTokens": 65536
+          }
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "name": "Google: Gemma 4 31B (free)",
+          "reasoning": true,
+          "input": [
+            "image",
+            "text"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
         },
         {
           "id": "openrouter/free",
@@ -279,14 +297,30 @@
             "text",
             "image"
           ],
+          "contextWindow": 200000,
+          "maxTokens": 65536,
           "cost": {
             "input": 0,
             "output": 0,
             "cacheRead": 0,
             "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32768
+          }
+        },
+        {
+          "id": "stealth/glyph-cluster",
+          "name": "Glyph Cluster",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 256000,
+          "maxTokens": 256000,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
         }
       ]
     },

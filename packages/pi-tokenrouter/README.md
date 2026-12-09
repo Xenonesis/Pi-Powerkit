@@ -4,13 +4,13 @@ Free TokenRouter model provider for the Pi coding agent.
 
 Adds the `tokenrouter` provider with a single verified free model:
 
-- `qwen/qwen3.8-max-free`
+- `deepseek/deepseek-v4.1-flash-1017-free`
 
 ## Models
 
 | Model | Context | Max Tokens | Reasoning |
 |-------|---------|-----------|-----------|
-| `qwen/qwen3.8-max-free` | 1,048,576 (1M) | 65,536 | no |
+| `deepseek/deepseek-v4.1-flash-1017-free` | 1,048,576 (1M) | 384,000 | yes |
 
 ## Setup
 
@@ -23,7 +23,7 @@ export TOKENROUTER_API_KEY="sk-..."
 ## Usage
 
 ```bash
-pi --model tokenrouter/qwen/qwen3.8-max-free
+pi --model tokenrouter/deepseek/deepseek-v4.1-flash-1017-free
 ```
 
 ## Known issues

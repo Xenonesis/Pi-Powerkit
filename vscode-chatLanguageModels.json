@@ -17,52 +17,37 @@
         "thinking": false
       },
       {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Meta: Muse Ember 1.1 (free)",
         "toolCalling": true,
         "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 524288,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
+        "toolCalling": true,
+        "vision": false,
+        "maxInputTokens": 262144,
+        "maxOutputTokens": 235929,
+        "contextWindow": 262144,
+        "streaming": true,
+        "thinking": true
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "toolCalling": true,
+        "vision": false,
         "maxInputTokens": 1000000,
-        "maxOutputTokens": 131072,
+        "maxOutputTokens": 900000,
         "contextWindow": 1000000,
         "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      {
-        "id": "stealth/glyph-cluster",
-        "name": "Stealth: Glyph Cluster (free)",
-        "toolCalling": true,
-        "vision": false,
-        "maxInputTokens": 256000,
-        "maxOutputTokens": 256000,
-        "contextWindow": 256000,
-        "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-        "toolCalling": true,
-        "vision": false,
-        "maxInputTokens": 1024000,
-        "maxOutputTokens": 921600,
-        "contextWindow": 1024000,
-        "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
+        "thinking": false
       },
       {
         "id": "liquid/lfm-3-1.7b:free",
@@ -73,28 +58,29 @@
         "maxOutputTokens": 8192,
         "contextWindow": 262144,
         "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
+        "thinking": true
       },
       {
-        "id": "dots-studio/dots-3-note-preview:free",
-        "name": "Dots Studio: Dots3-Note Preview (free)",
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
         "toolCalling": true,
         "vision": true,
-        "maxInputTokens": 512000,
-        "maxOutputTokens": 460800,
-        "contextWindow": 512000,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 943718,
+        "contextWindow": 1048576,
         "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
+        "thinking": true
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 131072,
+        "contextWindow": 1000000,
+        "streaming": true,
+        "thinking": true
       },
       {
         "id": "nvidia/nemotron-3.5-lightning:free",
@@ -105,28 +91,7 @@
         "maxOutputTokens": 65536,
         "contextWindow": 1000000,
         "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      {
-        "id": "cohere/north-mini-code:free",
-        "name": "Cohere: North Mini Code (free)",
-        "toolCalling": true,
-        "vision": false,
-        "maxInputTokens": 256000,
-        "maxOutputTokens": 64000,
-        "contextWindow": 256000,
-        "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
+        "thinking": true
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -137,12 +102,7 @@
         "maxOutputTokens": 65536,
         "contextWindow": 1000000,
         "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
+        "thinking": true
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -153,12 +113,18 @@
         "maxOutputTokens": 65536,
         "contextWindow": 256000,
         "streaming": true,
-        "thinking": true,
-        "supportsReasoningEffort": [
-          "low",
-          "medium",
-          "high"
-        ]
+        "thinking": true
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free)",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 262144,
+        "maxOutputTokens": 32768,
+        "contextWindow": 262144,
+        "streaming": true,
+        "thinking": true
       },
       {
         "id": "openrouter/free",
@@ -166,10 +132,21 @@
         "toolCalling": true,
         "vision": true,
         "maxInputTokens": 200000,
-        "maxOutputTokens": 32768,
+        "maxOutputTokens": 65536,
         "contextWindow": 200000,
         "streaming": true,
         "thinking": false
+      },
+      {
+        "id": "stealth/glyph-cluster",
+        "name": "Glyph Cluster",
+        "toolCalling": true,
+        "vision": false,
+        "maxInputTokens": 256000,
+        "maxOutputTokens": 256000,
+        "contextWindow": 256000,
+        "streaming": true,
+        "thinking": true
       }
     ]
   },
@@ -266,38 +243,26 @@
     "url": "https://api.cline.bot/api/v1",
     "models": [
       {
-        "id": "stealth/ox-alpha",
-        "name": "Ox Alpha Free",
+        "id": "cline-free/nemotron-3.5-super-vl",
+        "name": "Nemotron 3.5 Super VL (Cline Free)",
         "toolCalling": true,
         "maxInputTokens": 1048576,
-        "maxOutputTokens": 131072,
+        "maxOutputTokens": 235929,
         "thinking": true,
-        "streaming": true
+        "streaming": true,
+        "contextWindow": 1048576,
+        "vision": true
       },
       {
-        "id": "deepseek-ai/deepseek-v4-flash",
-        "name": "DeepSeek V4 Flash Free",
+        "id": "nvidia/nemotron-3.5-lightning-free",
+        "name": "Nemotron 3.5 Lightning (Cline Free)",
         "toolCalling": true,
         "maxInputTokens": 1048576,
-        "maxOutputTokens": 131072,
-        "thinking": true,
-        "streaming": true
-      },
-      {
-        "id": "stepfun/step-3.7-flash",
-        "name": "StepFun Step 3.7 Flash Free",
-        "toolCalling": true,
-        "maxInputTokens": 262144,
-        "maxOutputTokens": 256000,
-        "streaming": true
-      },
-      {
-        "id": "poolside/laguna-s-2.1:free",
-        "name": "Laguna S 2.1 Free",
-        "toolCalling": true,
-        "maxInputTokens": 262144,
         "maxOutputTokens": 32768,
-        "streaming": true
+        "thinking": true,
+        "streaming": true,
+        "contextWindow": 1048576,
+        "vision": false
       }
     ]
   },
@@ -331,6 +296,23 @@
         "toolCalling": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 131072,
+        "thinking": true,
+        "streaming": true
+      }
+    ]
+  },
+  {
+    "name": "TokenRouter Free",
+    "vendor": "customendpoint",
+    "apiKey": "${env:TOKENROUTER_API_KEY}",
+    "url": "https://api.tokenrouter.com/v1",
+    "models": [
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017-free",
+        "name": "DeepSeek V4.1 Flash 1017 (TokenRouter Free)",
+        "toolCalling": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 384000,
         "thinking": true,
         "streaming": true
       }

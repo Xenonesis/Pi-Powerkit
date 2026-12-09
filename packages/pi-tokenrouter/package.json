@@ -1,7 +1,7 @@
 {
   "name": "pi-tokenrouter",
   "version": "0.1.0",
-  "description": "TokenRouter free model provider for Pi coding agent (qwen/qwen3.8-max-free)",
+  "description": "TokenRouter free model provider for Pi coding agent (deepseek/deepseek-v4.1-flash-1017-free)",
   "license": "MIT",
   "dependencies": {
     "@earendil-works/pi-coding-agent": ">=0.79.0"

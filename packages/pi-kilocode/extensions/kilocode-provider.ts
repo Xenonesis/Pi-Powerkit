@@ -24,19 +24,21 @@ const KNOWN_INPUT: Record<string, true> = {
   image: true,
 };
 
-// Static fallback when the gateway is unreachable — refreshed 2026-11-12 (live-verified)
+// Static fallback when the gateway is unreachable — refreshed 2026-12-09 from live gateway (pricing 0/0)
 const FALLBACK_MODELS: Record<string, { ctx: number; out: number; reason: boolean; input: string[] }> = {
   "kilo-auto/free": { ctx: 256000, out: 32768, reason: false, input: ["text"] },
-  "nvidia/nemotron-3.5-super-vl:free": { ctx: 1000000, out: 131072, reason: true, input: ["text","image"] },
-  "stealth/glyph-cluster": { ctx: 256000, out: 256000, reason: true, input: ["text"] },
-  "baidu/ernie-5.5-flash-preview:free": { ctx: 1024000, out: 921600, reason: true, input: ["text"] },
+  "meta/muse-ember-1.1:free": { ctx: 1048576, out: 524288, reason: true, input: ["text","image"] },
+  "recursive/flint-v1.1:free": { ctx: 262144, out: 235929, reason: true, input: ["text"] },
+  "scaledown/toolcall:free": { ctx: 1000000, out: 900000, reason: false, input: ["text"] },
   "liquid/lfm-3-1.7b:free": { ctx: 262144, out: 8192, reason: true, input: ["text"] },
-  "dots-studio/dots-3-note-preview:free": { ctx: 512000, out: 460800, reason: true, input: ["text","image"] },
+  "particle-ai/particle-1:free": { ctx: 1048576, out: 943718, reason: true, input: ["text","image"] },
+  "nvidia/nemotron-3.5-super-vl:free": { ctx: 1000000, out: 131072, reason: true, input: ["text","image"] },
   "nvidia/nemotron-3.5-lightning:free": { ctx: 1000000, out: 65536, reason: true, input: ["text"] },
-  "cohere/north-mini-code:free": { ctx: 256000, out: 64000, reason: true, input: ["text"] },
   "nvidia/nemotron-3-ultra-550b-a55b:free": { ctx: 1000000, out: 65536, reason: true, input: ["text"] },
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": { ctx: 256000, out: 65536, reason: true, input: ["text","image"] },
-  "openrouter/free": { ctx: 200000, out: 32768, reason: false, input: ["text","image"] },
+  "google/gemma-4-31b-it:free": { ctx: 262144, out: 32768, reason: true, input: ["image","text"] },
+  "openrouter/free": { ctx: 200000, out: 65536, reason: false, input: ["text","image"] },
+  "stealth/glyph-cluster": { ctx: 256000, out: 256000, reason: true, input: ["text"] },
 };
 
 interface KiloModel {
@@ -91,6 +93,7 @@ async function fetchFreeModels(): Promise<KiloModel[]> {
         context_length?: number;
         top_provider?: { context_length?: number; max_completion_tokens?: number };
         architecture?: { input_modalities?: string[]; output_modalities?: string[] };
+        pricing?: { prompt?: string | number; completion?: string | number };
         opencode?: { variants?: Record<string, { reasoning?: { enabled?: boolean } }> };
       }>;
     };
@@ -99,6 +102,7 @@ async function fetchFreeModels(): Promise<KiloModel[]> {
     return models
       .filter((m) => m.id.endsWith(":free") || m.id.endsWith("-free") || m.id === "kilo-auto/free" || m.id === "stealth/glyph-cluster" || m.id === "openrouter/free")
       .filter((m) => !EXCLUDE_IDS[m.id])
+      .filter((m) => Number(m.pricing?.prompt) === 0 && Number(m.pricing?.completion) === 0)
       .filter((m) => (m.architecture?.output_modalities || ["text"]).includes("text"))
       .map((m) => {
         const fallback = FALLBACK_MODELS[m.id];
