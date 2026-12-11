@@ -317,5 +317,167 @@
         "streaming": true
       }
     ]
+  },
+  {
+    "name": "Ekoaham (ekoaham.com)",
+    "vendor": "customendpoint",
+    "apiKey": "sk-...",
+    "apiType": "chat-completions",
+    "models": [
+      {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      },
+      {
+        "id": "claude-sonnet-4-6",
+        "name": "Claude Sonnet 4.6 (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      },
+      {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      },
+      {
+        "id": "claude-opus-4-6",
+        "name": "Claude Opus 4.6 (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      },
+      {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      },
+      {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      },
+      {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (Ekoaham)",
+        "url": "https://ekoaham.com/v1/chat/completions",
+        "apiKey": "sk-...",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "contextWindow": 1048576,
+        "streaming": true,
+        "thinking": true,
+        "supportsReasoningEffort": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "requestHeaders": {
+          "Authorization": "Bearer sk-..."
+        }
+      }
+    ]
   }
 ]

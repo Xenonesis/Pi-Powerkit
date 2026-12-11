@@ -1,0 +1,21 @@
+{
+  "name": "pi-ekoaham",
+  "version": "0.1.0",
+  "description": "Ekoaham (ekoaham.com) provider with 7 free models for pi",
+  "keywords": [
+    "pi-package",
+    "ekoaham",
+    "free-models",
+    "provider"
+  ],
+  "license": "MIT",
+  "author": "pi-powerkit contributors",
+  "pi": {
+    "extensions": [
+      "extensions/ekoaham-provider.ts"
+    ]
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

@@ -83,7 +83,7 @@ if command -v pi &>/dev/null; then
 fi
 
 if command -v omp &>/dev/null; then
-  for pkg in pi-hermes-portal; do
+  for pkg in pi-hermes-portal pi-ekoaham; do
     pkg_dir="$SRC_DIR/packages/$pkg"
     [ -f "$pkg_dir/package.json" ] && [ -d "$pkg_dir/src" ] || continue
     omp plugin install "$pkg_dir" >/dev/null 2>&1 && echo "  -> $pkg installed (omp)" || echo "  -> $pkg omp install failed — run: omp plugin install $pkg_dir"
@@ -96,6 +96,8 @@ if [ ! -f "$PI_DIR/.env" ] && [ -f "$SRC_DIR/bootstrap/.env.example" ]; then
   cp "$SRC_DIR/bootstrap/.env.example" "$PI_DIR/.env"
   echo "  .env example copied"
 fi
+# Ekoaham is a single-file provider, so it is copied to extensions by the
+# pi-* loop above; its key is not in .env.example (keep it local only).
 chmod 600 "$PI_DIR/models.json" "$PI_DIR/.env" 2>/dev/null || true
 
 # =========================================================

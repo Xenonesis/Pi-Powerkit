@@ -180,6 +180,21 @@ PROVIDERS = [
             {"id": "deepseek/deepseek-v4.1-flash-1017-free", "name": "DeepSeek V4.1 Flash 1017 (TokenRouter Free)", "reasoning": True, "ctx": 1048576, "out": 384000, "input": ["text", "image"]},
         ],
     },
+    {
+        "name": "ekoaham",
+        "label": "Ekoaham",
+        "baseUrl": "https://ekoaham.com/v1",
+        "envKey": "EKOAAHAM_API_KEY",
+        "models": [
+            {"id": "claude-haiku-5-5", "name": "Claude Haiku 5.5 (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+            {"id": "claude-sonnet-4-6", "name": "Claude Sonnet 4.6 (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+            {"id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5 (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+            {"id": "claude-opus-4-6", "name": "Claude Opus 4.6 (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+            {"id": "claude-opus-5-5", "name": "Claude Opus 5.5 (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+            {"id": "claude-fable-5-2", "name": "Claude Fable 5.2 (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+            {"id": "gpt-6-luna", "name": "GPT-6 Luna (Ekoaham)", "reasoning": True, "ctx": 1048576, "out": 65536, "input": ["text"]},
+        ],
+    },
 ]
 
 
